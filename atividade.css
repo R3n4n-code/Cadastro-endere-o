@@ -1,0 +1,74 @@
+/* reset do css*/
+
+*{
+margin: 0%;
+padding: 0%;
+
+}
+
+h1{
+
+    text-align: center;
+
+    color: #2b262d;
+
+    margin-top: 50px;
+
+    
+}
+
+form{
+    margin: 30px auto 10px auto;
+
+
+
+    width: 250px;
+
+    height: 380px;
+
+    border-radius: 10px;
+
+    border: 6px solid;
+
+    border-color: #2b262d;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    background-color: #647295;
+
+    
+
+    
+
+}
+
+input{
+
+    border-radius: 5px;
+    text-align: center;
+    border-color: #2b262d;
+}
+
+label{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+button{
+    margin-top: 20px;
+    background-color: #9f496e;
+    color: #2b262d;
+    width: 60px;
+    height: 40px;
+    
+
+}
+body{
+    font-family: cursive;
+
+    background-color: #f2ebe5;
+}
